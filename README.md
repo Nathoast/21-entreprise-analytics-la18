@@ -7,7 +7,7 @@ Final Project Enterprise Analytics – Davin Jonathan Tjoan, Binus University
 ## Deliverables
 | Item | Link / File |
 |---|---|
-| Final Report | `report/Final_Report.pdf` *(menyusul)* |
+| Final Report | `Final Report US Airline Delay Analytics.pdf` |
 | Python Notebook | `Enana_Airline_Delay_Analytics.ipynb` |
 | Tableau Public Dashboard | *(isi link Tableau Public di sini)* |
 | Dataset | [Kaggle – US Flight Delay Jan 2017 – Jul 2022](https://www.kaggle.com/datasets/jawadkhattak/us-flight-delay-from-january-2017-july-2022) |
